@@ -245,10 +245,6 @@ We Turn Skin Into Art;
 </section>
 
 
-<!-- SERVICES SECTION -->
-
-
-
 <!-- OUR WORKS SECTION -->
 <section id="our-works" class="relative pt-24 pb-16 overflow-hidden" style="background: linear-gradient(to bottom, #aec1d0 0%, #ede8e1 45%, #ede8e1 100%);">
     <div id="our-works-anchor"></div>
@@ -311,11 +307,11 @@ We Turn Skin Into Art;
                 </button>
             </div>
 
-            <!-- Center Image Wrapper (Responsive Main Box) -->
+          
             <div class="w-[95%] sm:w-[80%] md:w-[50%] aspect-[4/5] md:aspect-[1.1/1] overflow-hidden shadow-2xl relative z-20 md:scale-105 rounded-sm" data-aos="fade-up" data-aos-duration="1000">
                 <img id="gallery-img-center" src="{{ asset('images/img-works-2.png') }}" class="w-full h-full object-cover object-center transition-all duration-500">
                 
-                <!-- Overlay Arrows for Mobile screens ONLY -->
+              
                 <button onclick="rotateGallery(-1)" class="md:hidden absolute left-2 top-1/2 -translate-y-1/2 bg-white/50 backdrop-blur-md p-2 rounded-full text-black opacity-80 hover:opacity-100 z-30 transition shadow-md" aria-label="Previous">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="stroke-current" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <line x1="19" y1="12" x2="5" y2="12"></line>
@@ -330,12 +326,12 @@ We Turn Skin Into Art;
                 </button>
             </div>
 
-            <!-- Right Image Wrapper (Desktop Only) -->
+
             <div class="hidden md:flex w-[24%] lg:w-[22%] flex-col items-center">
                 <div class="w-full aspect-[3/4] overflow-hidden grayscale opacity-75 transition-all duration-500 hover:opacity-100 hover:grayscale-0" data-aos="fade-left" data-aos-duration="1000">
                     <img id="gallery-img-right" src="{{ asset('images/img-works-3.png') }}" class="w-full h-full object-cover object-center transition-all duration-500">
                 </div>
-                <!-- Right Arrow (Desktop) -->
+        
                 <button onclick="rotateGallery(1)" class="mt-8 text-black opacity-60 hover:opacity-100 transition-opacity cursor-pointer z-30" data-aos="fade-up" data-aos-delay="200" aria-label="Next">
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" class="stroke-current" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                         <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -358,7 +354,6 @@ We Turn Skin Into Art;
 <!-- FOOTER SECTION -->
 <footer id="footer" class="relative pt-24 pb-8 overflow-hidden bg-[#354553] text-[#f2f2f2]">
     
-    <!-- Grain Noise Background -->
     <svg class="absolute inset-0 w-full h-full pointer-events-none" xmlns="http://www.w3.org/2000/svg"
          style="opacity:0.25; mix-blend-mode: multiply;">
         <filter id="grain-footer">
@@ -371,7 +366,7 @@ We Turn Skin Into Art;
     <div class="relative z-10 max-w-[1400px] w-full mx-auto px-6 lg:px-12">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-8">
             
-            <!-- COLUMN 1: LOCATION -->
+     
             <div class="flex flex-col items-center text-center" data-aos="fade-up" data-aos-duration="1000">
                 <h3 class="text-[clamp(1.8rem,3vw,2.4rem)] tracking-[0.15em] mb-4 text-white uppercase" style="font-family: 'Megrim', cursive;">LOCATION</h3>
                 <p class="text-[0.8rem] lg:text-[0.85rem] tracking-widest font-light mb-8 opacity-80">Davao City, Philippines</p>
@@ -380,7 +375,7 @@ We Turn Skin Into Art;
                 </div>
             </div>
 
-            <!-- COLUMN 2: BRAND LOGO -->
+     
             <div class="flex flex-col items-center text-center pt-2 md:pt-4" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="150">
                 <div class="w-32 md:w-40 mb-5 flex items-center justify-center">
                     <img src="{{ asset('images/logo-header.png') }}" class="w-full object-contain opacity-90 drop-shadow-lg" alt="Ink Logo">
@@ -390,31 +385,30 @@ We Turn Skin Into Art;
                 <p class="text-[0.85rem] tracking-[0.1em] font-light opacity-80">Tattoo & Aesthetics</p>
             </div>
 
-            <!-- COLUMN 3: INFO -->
             <div class="flex flex-col items-center text-center" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
                 
-                <!-- HOURS -->
+    
                 <h3 class="text-[clamp(1.8rem,3vw,2.4rem)] tracking-[0.15em] mb-4 text-white uppercase" style="font-family: 'Megrim', cursive;">HOURS</h3>
                 <p class="text-[0.75rem] lg:text-[0.8rem] tracking-widest font-light mb-1 opacity-80">Mon - Sat : 10:00 AM - 8:00 PM</p>
                 
-                <!-- SOCIALS -->
+           
                 <h3 class="text-[clamp(1.8rem,3vw,2.4rem)] tracking-[0.15em] mt-10 mb-6 text-white uppercase" style="font-family: 'Megrim', cursive;">SOCIALS</h3>
                 <div class="flex items-center justify-center gap-6 mb-10">
                     <a href="#" class="opacity-80 hover:opacity-100 hover:scale-110 transition-all duration-300">
-                        <!-- Facebook -->
+                    
                         <svg class="w-[1.3rem] h-[1.3rem] fill-current text-white" viewBox="0 0 32 32"><path d="M19 6h5V0h-5c-3.86 0-7 3.14-7 7v3H8v6h4v16h6V16h5l1-6h-6V7c0-.542.458-1 1-1z"/></svg>
                     </a>
                     <a href="#" class="opacity-80 hover:opacity-100 hover:scale-110 transition-all duration-300">
-                        <!-- Instagram -->
+                     
                         <svg class="w-[1.4rem] h-[1.4rem] fill-current text-white" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
                     </a>
                     <a href="#" class="opacity-80 hover:opacity-100 hover:scale-110 transition-all duration-300">
-                        <!-- TikTok -->
+                    
                         <svg class="w-[1.4rem] h-[1.4rem] fill-current text-white" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1.04-.1z"/></svg>
                     </a>
                 </div>
 
-                <!-- CONTACT -->
+         
                 <h3 class="text-[clamp(1.8rem,3vw,2.4rem)] tracking-[0.15em] mb-4 text-white uppercase" style="font-family: 'Megrim', cursive;">CONTACT</h3>
                 <a href="mailto:sample@gmail.com" class="block text-[0.75rem] lg:text-[0.8rem] tracking-widest font-light mb-1 opacity-80 text-white no-underline !text-[#f2f2f2] hover:opacity-100 transition-opacity">sample@gmail.com</a>
                 <a href="tel:+639994928190" class="block text-[0.75rem] lg:text-[0.8rem] tracking-widest font-light opacity-80 text-white no-underline !text-[#f2f2f2] hover:opacity-100 transition-opacity">+63 999 492 8190</a>
@@ -424,7 +418,7 @@ We Turn Skin Into Art;
         </div>
     </div>
 
-    <!-- Divider Bar / Copyright -->
+
     <div class="w-full border-t border-white/20 mt-16 pt-6 relative z-10 text-center px-4">
         <p class="text-[0.65rem] md:text-[0.75rem] font-light tracking-widest opacity-70">
             Copyright &copy; Tattoo Website. All Rights Reserved. Designed & Developed by R Web Solutions Corp.
@@ -456,7 +450,7 @@ AOS.init({
         const logo     = document.getElementById('navLogo');
         const isMenuOpen = nav.classList.contains('mobile-menu-active');
 
-        // Background color and blur apply on both scroll AND hover
+       
         if ((scrolled || isHovered) && !isMenuOpen) {
             nav.style.backgroundColor = 'rgba(30, 40, 50, 0.90)';
             nav.style.backdropFilter  = 'blur(8px)';
@@ -465,7 +459,7 @@ AOS.init({
             nav.style.backdropFilter  = 'none';
         }
 
-        // Padding and logo shrinking ONLY applies on scroll to prevent the rapid flicker bug on hover
+       
         if (scrolled && !isMenuOpen) {
             nav.style.paddingTop      = '0.8rem';
             nav.style.paddingBottom   = '0.8rem';
@@ -498,7 +492,7 @@ AOS.init({
             const targetId = this.getAttribute('data-scroll-to');
             handleScrollTo(targetId);
 
-            // open and close 
+         
             if (isMobileMenuOpen) {
                 toggleMobileMenu();
             }
@@ -527,7 +521,7 @@ AOS.init({
                 link.style.opacity = '1';
             });
             
-            document.body.style.overflow = 'hidden'; // Prevent background scroll
+            document.body.style.overflow = 'hidden'; 
         } else {
             nav.classList.remove('mobile-menu-active');
             applyNavStyle(); 
@@ -540,7 +534,7 @@ AOS.init({
                 link.style.opacity = '0';
             });
             
-            document.body.style.overflow = ''; // Restore scroll
+            document.body.style.overflow = ''; 
         }
     }
 
@@ -566,7 +560,7 @@ AOS.init({
         const centerIndex = (galleryIndex + 1) % galleryImages.length;
         const rightIndex = (galleryIndex + 2) % galleryImages.length;
 
-        // fade transition
+      
         const imgs = [
             document.getElementById('gallery-img-left'),
             document.getElementById('gallery-img-center'),
