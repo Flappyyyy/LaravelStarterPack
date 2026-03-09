@@ -7,14 +7,14 @@
     <div class="max-w-6xl mx-auto px-4">
         <div class="h-16 flex items-center justify-between">
 
-            <a href="{{ route('home') }}" class="font-bold tracking-wide">
+            <a href="{{ route('home') }}" class="font-bold tracking-wide">  
                 MySite
             </a>
 
             <nav class="hidden md:flex items-center gap-1">
                 <a class="{{ $linkBase }} {{ $active('home') }}" href="{{ route('home') }}">Home</a>
-                <a class="{{ $linkBase }} {{ $active('about') }}" href="{{ route('about') }}">About</a>
-                <a class="{{ $linkBase }} {{ $active('contact') }}" href="{{ route('contact') }}">Contact</a>
+                <a class="{{ $linkBase }} {{ $active('about') }}" href="{{ route('about') }}">Artist</a>
+                <a class="{{ $linkBase }} {{ $active('contact') }}" href="{{ route('contact') }}">Gallery</a>
             </nav>
 
             <div class="hidden md:flex items-center gap-2">

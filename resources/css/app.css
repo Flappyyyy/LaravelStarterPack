@@ -1,3 +1,78 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  * {
+    @apply font-['Helvetica',_sans-serif];
+  }
+  body {
+    @apply bg-[#e6e1d8] text-[#333] m-0 p-0 box-border antialiased;
+  }
+  section {
+    @apply py-20 px-[10%];
+  }
+  h1, h2, h3 {
+    @apply text-center tracking-[3px];
+  }
+  p {
+    @apply text-center mt-2.5 text-[#777];
+  }
+  iframe {
+    @apply w-full h-[150px] border-none;
+  }
+}
+
+@layer components {
+  .hero {
+    @apply h-[80vh] flex items-center justify-center bg-[#111] text-white;
+  }
+  .hero h1 {
+    @apply text-[48px] tracking-[5px];
+  }
+  .intro {
+    @apply text-center;
+  }
+  .intro h2 {
+    @apply text-[28px];
+  }
+  .divider {
+    @apply h-[6px] bg-[#6d7a61];
+  }
+  .artists {
+    @apply bg-[#3f4a56];
+  }
+  .artist-grid {
+    @apply grid grid-cols-1 md:grid-cols-3 gap-5 mt-10;
+  }
+  .artist {
+    @apply bg-white overflow-hidden;
+  }
+  .artist img {
+    @apply w-full block;
+  }
+  .services {
+    @apply bg-[#3f4a56] text-white text-center;
+  }
+  .tabs {
+    @apply mt-5;
+  }
+  .tabs span {
+    @apply mx-5 pb-1 border-b-[2px] border-[#8a947a] cursor-pointer;
+  }
+  .works {
+    @apply text-center;
+  }
+  .works-grid {
+    @apply mt-10 grid grid-cols-1 md:grid-cols-3 gap-[15px];
+  }
+  .works img {
+    @apply w-full h-[250px] object-cover;
+  }
+  footer {
+    @apply bg-[#3f4a56] text-white py-[60px] px-[10%];
+  }
+  .footer-grid {
+    @apply grid grid-cols-1 md:grid-cols-3 gap-[30px] text-center;
+  }
+}
